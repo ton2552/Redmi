@@ -1,0 +1,14 @@
+C:\ton2552\RandomPrizeWinForms\bin\Debug\net8.0-windows\RandomPrizeWinForms.exe
+C:\ton2552\RandomPrizeWinForms\bin\Debug\net8.0-windows\RandomPrizeWinForms.deps.json
+C:\ton2552\RandomPrizeWinForms\bin\Debug\net8.0-windows\RandomPrizeWinForms.runtimeconfig.json
+C:\ton2552\RandomPrizeWinForms\bin\Debug\net8.0-windows\RandomPrizeWinForms.dll
+C:\ton2552\RandomPrizeWinForms\bin\Debug\net8.0-windows\RandomPrizeWinForms.pdb
+C:\ton2552\RandomPrizeWinForms\obj\Debug\net8.0-windows\RandomPrizeWinForms.GeneratedMSBuildEditorConfig.editorconfig
+C:\ton2552\RandomPrizeWinForms\obj\Debug\net8.0-windows\RandomPrizeWinForms.AssemblyInfoInputs.cache
+C:\ton2552\RandomPrizeWinForms\obj\Debug\net8.0-windows\RandomPrizeWinForms.AssemblyInfo.cs
+C:\ton2552\RandomPrizeWinForms\obj\Debug\net8.0-windows\RandomPrizeWinForms.csproj.CoreCompileInputs.cache
+C:\ton2552\RandomPrizeWinForms\obj\Debug\net8.0-windows\RandomPrizeWinForms.dll
+C:\ton2552\RandomPrizeWinForms\obj\Debug\net8.0-windows\refint\RandomPrizeWinForms.dll
+C:\ton2552\RandomPrizeWinForms\obj\Debug\net8.0-windows\RandomPrizeWinForms.pdb
+C:\ton2552\RandomPrizeWinForms\obj\Debug\net8.0-windows\RandomPrizeWinForms.genruntimeconfig.cache
+C:\ton2552\RandomPrizeWinForms\obj\Debug\net8.0-windows\ref\RandomPrizeWinForms.dll
